@@ -1,1 +1,1 @@
-请访问: https://foxymachines.guizhanss.wiki/
+请访问: https://slimefun-addons-wiki.guizhanss.cn/foxy-machines/
